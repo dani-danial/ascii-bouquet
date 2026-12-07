@@ -1,4 +1,4 @@
-# for pisya ♥ — ASCII Bouquet (PWA & Windows Widget)
+# — ASCII Bouquet (PWA & Windows Widget)
 
 An interactive, spinning 3D ASCII flower bouquet built as an installable Progressive Web App (PWA) for iPhone & Android, plus a lightweight native Windows desktop widget.
 
